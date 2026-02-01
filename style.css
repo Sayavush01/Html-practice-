@@ -1,0 +1,27 @@
+
+img {
+  display: block;
+  margin: auto;
+  width: 40%;
+}
+body {
+    background-color: #8a633e;
+}
+ h1 {
+     font-size:54px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin: auto;
+     font-family:'Courier New', Courier, monospace;
+}
+h3 {
+     font-size:30px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin: auto;
+     font-family:'Courier New', Courier, monospace;
+}
+audio  {
+       margin: auto;
+       display: block;
+}
